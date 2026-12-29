@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0e0f14;
+      --surface: #171923;
+      --text: #f3f4f6;
+      --muted: #a1a7b3;
+      --accent: #f59e0b;
+      --border: #282c3a;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8f9fb;
+        --surface: #ffffff;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #b45309;
+        --border: #e5e7eb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 2rem 1.75rem;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    p, li { color: var(--text); }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    .note {
+      padding: 0.9rem 1rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(245, 158, 11, 0.08);
+      font-size: 0.95rem;
+    }
+    a { color: var(--accent); }
+    ul { padding-left: 1.25rem; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Orbit</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 29, 2026<br />
+      <strong>App Package:</strong> com.aistudio.orbitnearby.kqvzmt<br />
+      <strong>Developer / Contact:</strong> [Your Name or Developer Name] &mdash;
+      <a href="mailto:orbituserhelp@gmail.com">orbituserhelp@gmail.com</a>
+    </p>
+
+    <p class="note">
+      <strong>Note:</strong> This policy explains how the Orbit Android app collects, uses, stores, and protects information. Before publishing, replace the bracketed developer name and <code>orbituserhelp@gmail.com</code> with your public contact details.
+    </p>
+
+    <h2>1. Age Requirement</h2>
+    <p>
+      Orbit is strictly intended for adults aged <strong>18 years and older</strong>. During profile setup, users must confirm they are at least 18 years old. We do not knowingly collect personal information from anyone under 18. If we become aware that a minor has created an account, we will delete the account and associated data.
+    </p>
+
+    <h2>2. Information We Collect</h2>
+    <p>We collect only the information needed to operate Orbit's matching, discovery, and messaging features:</p>
+    <ul>
+      <li><strong>Account &amp; Authentication Data (Google Sign-In / Firebase Authentication):</strong> Unique user ID, display name, Google profile photo URL (if available), and email address. Your email address is stored in a private account record and is <em>never</em> displayed to other users.</li>
+      <li><strong>Profile Information:</strong> First name or nickname, age, gender and seeking preference, relationship intent, short bio, selected interests, optional city or neighborhood label, profile card accent color, photo blur preferences, discreet photo flag, and chat photo preference toggle.</li>
+      <li><strong>Approximate Location (Optional):</strong> If you grant Android's <code>ACCESS_COARSE_LOCATION</code> permission, we read your approximate location and round the coordinates to a ~1 km (0.01&deg;) grid before saving them. We do not request or collect fine/precise GPS location, and you can disable sharing your distance in your profile at any time.</li>
+      <li><strong>Social Interactions &amp; Safety Records:</strong> Sparks (likes), 1:1 conversations and text messages, your blocked-users list, and any safety reports you submit (which include the reported user ID, reason, and optional details).</li>
+      <li><strong>Local On-Device Data:</strong> Your theme preference (dark/light), optional locally picked photo preview URI (selected via Android's zero-permission Photo Picker), and—if you enable the optional <em>Orbit Drift</em> disguise lock—a salted SHA-256 hash of your 4-digit PIN, auto-lock setting, and local game high score. This data stays strictly on your device and is not uploaded to our servers.</li>
+    </ul>
+
+    <h2>3. How We Use Your Information</h2>
+    <ul>
+      <li>Create and maintain your Orbit account and authenticate sign-in.</li>
+      <li>Display your profile to compatible nearby adult users based on interests, preferences, and approximate distance.</li>
+      <li>Deliver sparks, mutual match notifications inside the app, and 1:1 chat messages.</li>
+      <li>Enforce blocking, investigate safety reports, and maintain a respectful PG-13 community environment.</li>
+    </ul>
+
+    <h2>4. Ads, Tracking, and Third-Party Services</h2>
+    <p>
+      Orbit is currently free with <strong>no advertisements</strong>, no advertising ID (<code>AD_ID</code>) permission, and no third-party ad tracking SDKs. We do not sell your personal information.
+    </p>
+    <p>We rely on the following service providers solely to run the app:</p>
+    <ul>
+      <li><strong>Google Firebase Authentication &amp; Cloud Firestore:</strong> Account sign-in, encrypted-in-transit storage, and real-time database sync.</li>
+      <li><strong>Google Play Services (Location):</strong> Optional approximate location lookup when initiated by the user.</li>
+    </ul>
+    <p>
+      For details on how Google handles data in Firebase and Google Play Services, see the
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      If future versions of Orbit introduce ads or optional paid features, this Privacy Policy will be updated before those features go live.
+    </p>
+
+    <h2>5. Permissions We Request</h2>
+    <ul>
+      <li><strong>INTERNET:</strong> Required for sign-in, profile discovery, and messaging.</li>
+      <li><strong>ACCESS_COARSE_LOCATION (optional):</strong> Used only when you choose to share approximate distance. Never required to browse or chat.</li>
+    </ul>
+    <p>
+      Orbit uses the Android Photo Picker for selecting profile photo previews, so it does not request broad photo or storage access permissions.
+    </p>
+
+    <h2>6. Data Security &amp; Retention</h2>
+    <p>
+      Data sent between the Orbit app and Firebase is encrypted in transit using HTTPS/TLS. Private account details (such as your email address and block list) are restricted by database security rules so only your authenticated account can access them. Safety reports are write-only from the app and cannot be read by other users.
+    </p>
+    <p>
+      We retain your account and profile data while your account remains active. Locally stored preferences (including your PIN hash and high score) are cleared when you uninstall Orbit or clear app storage in Android settings.
+    </p>
+
+    <h2>7. Your Privacy Choices &amp; Account Deletion</h2>
+    <p>You can edit your profile, disable distance sharing, blur your profile photo, mark your photo as discreet, block other users, or sign out at any time inside the app.</p>
+    <p>
+      To request permanent deletion of your Orbit account and associated server data (profile, private settings, sparks, block list, and messages), please visit our
+      <a href="delete-account.html">Account &amp; Data Deletion page</a> or email
+      <a href="mailto:orbituserhelp@gmail.com">orbituserhelp@gmail.com</a> from the Google account email associated with your profile. Deletion requests are processed within 30 days.
+    </p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or your data, contact:<br />
+      <strong>[Your Name or Developer Name]</strong><br />
+      Email: <a href="mailto:orbituserhelp@gmail.com">orbituserhelp@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Orbit. All rights reserved. This template is provided as a starting point and does not constitute legal advice.
+    </footer>
+  </main>
+</body>
+</html>
